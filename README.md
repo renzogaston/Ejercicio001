@@ -14,7 +14,7 @@ CREATE TABLE [dbo].[Seminario] (
 );
 Tabla RegistroAsistencia
 
-REATE TABLE [dbo].[RegistroAsistencia] (
+CREATE TABLE [dbo].[RegistroAsistencia] (
     [NumeroRegistro]   INT  IDENTITY (1, 1) NOT NULL,
     [CodigoSeminario]  INT  NOT NULL,
     [CodigoEstudiante] INT  NOT NULL,
